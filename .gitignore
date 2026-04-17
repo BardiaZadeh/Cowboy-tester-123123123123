@@ -1,0 +1,79 @@
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Editors
+.vscode/
+.idea/
+*.iml
+
+# Node / JS
+node_modules/
+.pnpm-store/
+.pnpm-debug.log*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm/
+.yarn/
+.yarnrc.yml
+.pnp.*
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Build
+dist/
+build/
+out/
+.next/
+.turbo/
+coverage/
+*.tsbuildinfo
+
+# Expo
+.expo/
+.expo-shared/
+expo-env.d.ts
+*.jks
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+web-build/
+
+# iOS
+ios/Pods/
+ios/build/
+ios/*.xcworkspace/xcuserdata/
+ios/*.xcodeproj/xcuserdata/
+ios/*.xcodeproj/project.xcworkspace/xcuserdata/
+
+# Android
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+*.keystore
+!debug.keystore
+
+# macOS (react-native-macos)
+macos/Pods/
+macos/build/
+
+# Cloudflare / Wrangler
+.wrangler/
+.dev.vars
+.mf/
+
+# Sentry
+.sentryclirc
+
+# Misc
+.cache/
+tmp/
+*.log
